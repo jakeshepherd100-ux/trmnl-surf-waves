@@ -5,7 +5,7 @@ import sys
 import time
 import urllib.request
 
-POINTS = ["D0346", "D0320", "D0424", "D0513"]
+POINTS = ["D0346", "D0320", "D0424", "D0506"]
 URL = ("https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/"
        "{}_forecast.nc.ascii?waveTime,waveHs,waveTp")
 

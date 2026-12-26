@@ -10,7 +10,7 @@ import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-SPOTS = {"D0346": "OB Pier", "D0320": "Sunset Cliffs", "D0424": "PB Point", "D0513": "Scripps"}
+SPOTS = {"D0346": "OB Pier", "D0320": "Sunset Cliffs", "D0424": "PB Point", "D0506": "Scripps"}
 FIELDS = ["time", "spot", "wave_ft", "period_s", "swell_from_deg", "wind_mph", "wind_from_deg", "tide_ft", "tide_rising"]
 LA = ZoneInfo("America/Los_Angeles")
 
